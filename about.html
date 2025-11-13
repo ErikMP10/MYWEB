@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Sabor Mediterráneo - Cocina Tradicional</title>
+    <style>
+        /* Variables de color */
+        :root {
+            --color-principal: #A8201A; /* Rojo vino / terracota */
+            --color-secundario: #F0A500; /* Dorado mostaza */
+            --color-fondo: #FEFBF3; /* Blanco roto / Crema */
+            --color-texto: #333;
+            --color-claro: white;
+        }
+
+        /* Estilos generales */
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px 0;
+        }
+
+        h2 {
+            text-align: center;
+            color: var(--color-principal);
+            font-size: 2.2em;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--color-secundario);
+            display: inline-block;
+            padding-bottom: 5px;
+            width: 100%;
+        }
+
+        /* Header y Navegación */
+        header {
+            background-color: var(--color-principal);
+            color: var(--color-claro);
+            padding: 10px 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-family: 'Playfair Display', serif; /* Simula una fuente elegante */
+            font-size: 1.8em;
+            color: var(--color-secundario);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: var(--color-claro);
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--color-secundario);
+        }
+
+        /* Sección Hero / Bienvenida */
+        .hero {
+            background: url('https://via.placeholder.com/1200x500/A8201A/ffffff?text=Plato+Exquisito') center/cover no-repeat;
+            color: var(--color-claro);
+            text-align: center;
+            padding: 100px 20px;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+
+        .hero h2 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            border-bottom: none;
+            color: var(--color-claro);
+            width: auto;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+
+        .boton-reserva {
+            background-color: var(--color-secundario);
+            color: var(--color-principal);
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .boton-reserva:hover {
+            background-color: #e09e00;
+        }
+
+        /* Sección Menú */
+        #menu .plato {
+            border-bottom: 1px dashed #ccc;
+            padding: 15px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .plato:last-child {
+            border-bottom: none;
+        }
+
+        .plato h4 {
+            margin: 0;
+            color: var(--color-principal);
+            font-size: 1.1em;
+        }
+
+        .plato p {
+            margin: 5px 0 0;
+            font-style: italic;
+            font-size: 0.9em;
+            color: #666;
+            flex-grow: 1;
+            margin-left: 15px;
+        }
+        
+        .plato .precio {
+            font-weight: bold;
+            color: var(--color-secundario);
+        }
+        
+        /* Sección Contacto */
+        #contacto {
+            background-color: var(--color-principal);
+            color: var(--color-claro);
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        #contacto h2 {
+            color: var(--color-secundario);
+        }
+
+        #contacto p {
+            margin-bottom: 15px;
+        }
+        
+        /* Footer */
+        footer {
+            background: #333;
+            color: var(--color-claro);
+            text-align: center;
+            padding: 15px 0;
+            font-size: 0.8em;
+        }
+
+        /* Ajustes para móvil */
+        @media (max-width: 600px) {
+            header .container {
+                flex-direction: column;
+            }
+            nav ul li {
+                margin: 0 10px;
+            }
+            .hero {
+                height: 300px;
+            }
+            .hero h2 {
+                font-size: 2em;
+            }
+            .plato {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .plato p {
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>El Sabor Mediterráneo</h1>
+            <nav>
+                <ul>
+                    <li><a href="#mision">Nuestra Historia</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#contacto">Reserva</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <h2>Disfruta el Verdadero Sabor de la Costa</h2>
+        <p>Ingredientes frescos, recetas tradicionales y un ambiente acogedor.</p>
+        <a href="#contacto" class="boton-reserva">¡Haz tu Reserva Hoy!</a>
+    </div>
+
+    <div class="container">
+        
+        <section id="mision" style="text-align: center; padding: 40px 0;">
+            <h2>Nuestra Misión</h2>
+            <p>En **El Sabor Mediterráneo**, creemos que la comida es una celebración. Nos dedicamos a servir platos auténticos de la cocina mediterránea, utilizando solo los mejores productos locales y de temporada. Ven y siente la calidez de nuestro hogar.</p>
+        </section>
+
+        <section id="menu">
+            <h2>Menú Destacado</h2>
+            
+            <div class="plato">
+                <h4>Paella Clásica de Mariscos</h4>
+                <p>Arroz en su punto con langostinos, calamares y mejillones.</p>
+                <span class="precio">18.50 €</span>
+            </div>
+
+            <div class="plato">
+                <h4>Lubina a la Sal</h4>
+                <p>Pescado fresco horneado en costra de sal, servido con verduras.</p>
+                <span class="precio">22.00 €</span>
+            </div>
+
+            <div class="plato">
+                <h4>Tarta de la Abuela (Postre)</h4>
+                <p>Receta familiar con galleta, chocolate y natilla casera.</p>
+                <span class="precio">5.50 €</span>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="#" class="boton-reserva" style="background-color: var(--color-principal); color: var(--color-claro);">Ver Menú Completo (PDF)</a>
+            </div>
+
+        </section>
+
+    </div>
+
+    <section id="contacto">
+        <h2>Contáctanos y Reserva</h2>
+        <p>¡Te esperamos!</p>
+        <p>📍 Calle Ficticia 123, Ciudad del Sabor</p>
+        <p>📞 Teléfono: (555) 123-4567</p>
+        <p>📧 Email: contacto@elsabormediterraneo.com</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 El Sabor Mediterráneo. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
