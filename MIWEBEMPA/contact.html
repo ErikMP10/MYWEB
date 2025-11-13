@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Guerra Fría (1947-1991)</title>
+    <style>
+        /* Variables de color inspiradas en la época y seriedad */
+        :root {
+            --color-rojo: #A30000; /* Bloque Oriental */
+            --color-azul: #004A77; /* Bloque Occidental */
+            --color-gris: #333; /* Texto principal */
+            --color-fondo: #f8f8f8; /* Fondo claro */
+            --color-acento: #E0A800; /* Dorado para acentos */
+        }
+
+        /* Estilos generales */
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--color-fondo);
+            color: var(--color-gris);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px 0;
+        }
+
+        h2, h3 {
+            font-family: 'Arial Black', sans-serif;
+            text-align: center;
+        }
+
+        h2 {
+            color: var(--color-azul);
+            font-size: 2.5em;
+            padding-top: 20px;
+        }
+        
+        h3 {
+            color: var(--color-rojo);
+            font-size: 1.5em;
+            margin-top: 30px;
+            border-bottom: 2px solid var(--color-rojo);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+
+        /* Header y Navegación */
+        header {
+            background-color: var(--color-gris);
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            color: var(--color-acento);
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--color-acento);
+        }
+
+        /* Bloques de Información (Grid) */
+        .info-grid {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            margin: 40px 0;
+            flex-wrap: wrap; /* Permite que los bloques bajen en pantallas pequeñas */
+        }
+
+        .bloque {
+            background: white;
+            padding: 20px;
+            border-left: 5px solid var(--color-azul);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            flex: 1;
+            min-width: 300px; /* Asegura que no se colapsen demasiado */
+        }
+        
+        .bloque.oriental {
+            border-left: 5px solid var(--color-rojo);
+        }
+
+        .bloque h4 {
+            color: var(--color-azul);
+            margin-top: 0;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 10px;
+        }
+        
+        .bloque.oriental h4 {
+            color: var(--color-rojo);
+        }
+
+        /* Lista de Conflictos Clave */
+        .lista-conflictos {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+        }
+        
+        .lista-conflictos li {
+            background-color: #eee;
+            margin-bottom: 8px;
+            padding: 10px;
+            border-left: 3px solid var(--color-acento);
+        }
+
+
+        /* Footer */
+        footer {
+            background: var(--color-gris);
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>LA GUERRA FRÍA 🥶</h1>
+            <nav>
+                <ul>
+                    <li><a href="#introduccion">Introducción</a></li>
+                    <li><a href="#bloques">Bloques</a></li>
+                    <li><a href="#conflictos">Conflictos Clave</a></li>
+                    <li><a href="#caida">Fin del Conflicto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="introduccion" style="padding: 20px 0; text-align: center;">
+            <h2>El Enfrentamiento de las Superpotencias</h2>
+            <p>La **Guerra Fría** fue un enfrentamiento político, económico, social, ideológico, militar e informativo iniciado tras el fin de la Segunda Guerra Mundial (1947), que enfrentó a dos grandes bloques liderados por <strong>Estados Unidos (Occidente)</strong> y la <strong>Unión Soviética (Oriente)</strong>.</p>
+            <p style="font-style: italic;">Nunca hubo un enfrentamiento militar directo entre las dos superpotencias, de ahí el nombre "Fría".</p>
+        </section>
